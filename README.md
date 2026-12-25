@@ -28,7 +28,7 @@ I build practical, reliable, real-world software across **fintech payment infras
 - **Digital Marketplace:** Running **[GrowCartBD](https://growcartbd.cv)** — an automated gaming top-up & digital products marketplace supporting BDT, INR & USD.
 - **Hosting Infrastructure:** Operating **[DurontoHost](https://durontohost.bond)** — BDIX hosting storefront, WHMCS client portal & live uptime status platform.
 - **Security & Open Source:** Created **[Fraud Detection Checkout](https://github.com/mushfiqtaowhid/fraud-detection-checkout)** — a Bangladesh 64-district WooCommerce courier & delivery risk analyzer.
-- **Currently Exploring:** **Bhasha Lab** (Bangla-focused AI platform with SSE streaming chat & vision OCR) and **OrderChokh** (planned multi-merchant fraud intelligence SaaS).
+- **Live & Building:** **[OrderChokh](https://orderchokh.cv)** (live multi-merchant fraud intelligence SaaS) and **Bhasha Lab** (planned Bangla-focused AI platform with SSE streaming chat & vision OCR) (live multi-merchant fraud intelligence SaaS).
 
 ---
 
@@ -75,6 +75,14 @@ I build practical, reliable, real-world software across **fintech payment infras
 
 ---
 
+### `◈` Language Status
+
+<div align="center">
+  <img src="./assets/languages.svg" alt="Most Used Languages — Mushfiq Taowhid" width="100%" />
+</div>
+
+---
+
 ### `▤` Featured Projects
 
 <table>
@@ -100,9 +108,9 @@ I build practical, reliable, real-world software across **fintech payment infras
 | **GrowCartBD** | Digital Marketplace | `Live` | Next.js, React, TS, Tailwind | [growcartbd.cv](https://growcartbd.cv) |
 | **DurontoHost** | BDIX Web Hosting | `Live` | HTML5, CSS3, JS, WHMCS | [durontohost.bond](https://durontohost.bond) |
 | **Fraud Detection Checkout** | WooCommerce Security | `Live` | PHP, WordPress, WooCommerce | [GitHub](https://github.com/mushfiqtaowhid/fraud-detection-checkout) |
-| **Bhasha Lab** | Bangla AI Platform | `In Dev` | Next.js, React, TS, SSE | [bhasha-lab.cv](https://bhasha-lab.cv) |
+| **Bhasha Lab** | Bangla AI Platform | `Planned` | Next.js, React, TS, SSE | [bhasha-lab.cv](https://bhasha-lab.cv) |
 | **T07 Music Bot** | Discord & Real-Time | `In Dev` | Node.js, Lavalink v4, Socket.io | — |
-| **OrderChokh** | Fraud Intel SaaS | `Planned` | PHP / Node.js, MySQL | [orderchokh.cv](https://orderchokh.cv) |
+| **OrderChokh** | Fraud Intel SaaS | `Live` | PHP / Node.js, MySQL | [orderchokh.cv](https://orderchokh.cv) |
 | **Hearty Bloom BD** | E-Commerce Concept | `Planned` | WordPress, WooCommerce | — |
 
 <details>
