@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 306" width="440" height="306">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#100A1F"/><stop offset="100%" stop-color="#050608"/></linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#C4B5FD"/></linearGradient>
+  </defs>
+  <rect width="440" height="306" rx="16" fill="url(#cbg)"/>
+  <rect x="1" y="1" width="438" height="304" rx="15" fill="none" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="10" y="10" width="420" height="122" rx="11" fill="#1A1033"/>
+  <rect x="20" y="20" width="130" height="20" rx="5" fill="#050709" stroke="#8B5CF6" stroke-opacity="0.55"/>
+  <text x="85" y="34" text-anchor="middle" fill="#EDE9FE" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">VIBRANIUM / 02</text>
+  <g transform="translate(220,76)"><polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="#0B0714" stroke="#8B5CF6" stroke-width="2.4"/><circle r="15" fill="none" stroke="#C4B5FD" stroke-width="2"/><circle r="5" fill="#22FF55"/></g>
+  <text x="24" y="160" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="800">OrderChokh (LIVE)</text>
+  <text x="24" y="179" fill="#C4B5FD" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">SAAS • FRAUD &amp; COURIER INTEL</text>
+  <text x="24" y="202" fill="#CBD5E1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.3">Multi-merchant fraud scoring &amp; courier analytics for BD.</text>
+  <rect x="24" y="220" width="56" height="22" rx="6" fill="#05080A" stroke="#8B5CF6" stroke-opacity="0.72"/><text x="52.0" y="235" text-anchor="middle" fill="#EDE9FE" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">SAAS</text><rect x="88" y="220" width="74" height="22" rx="6" fill="#05080A" stroke="#8B5CF6" stroke-opacity="0.72"/><text x="125.0" y="235" text-anchor="middle" fill="#EDE9FE" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">RISK AI</text><rect x="170" y="220" width="56" height="22" rx="6" fill="#05080A" stroke="#8B5CF6" stroke-opacity="0.72"/><text x="198.0" y="235" text-anchor="middle" fill="#EDE9FE" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">LIVE</text>
+  <rect x="24" y="256" width="154" height="32" rx="9" fill="url(#btn)"/>
+  <text x="101" y="276" text-anchor="middle" fill="#050709" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="900">View project &#8599;</text>
+  <rect x="380" y="256" width="36" height="32" rx="9" fill="#070A0D" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="398" y="277" text-anchor="middle" fill="#EDE9FE" font-family="ui-monospace,monospace" font-size="14">&#8599;</text>
+</svg>
