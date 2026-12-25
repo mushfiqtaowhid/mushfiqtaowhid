@@ -1,104 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 265" width="920" height="265">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" width="920" height="278">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#050C07"/>
-      <stop offset="50%" stop-color="#0A1A10"/>
-      <stop offset="100%" stop-color="#06110A"/>
+      <stop offset="0%" stop-color="#040D07"/>
+      <stop offset="50%" stop-color="#08121B"/>
+      <stop offset="100%" stop-color="#13080B"/>
     </linearGradient>
-    <radialGradient id="glowL" cx="12%" cy="35%" r="38%">
-      <stop offset="0%" stop-color="#22FF55" stop-opacity="0.22"/>
+    <radialGradient id="omniGlow" cx="10%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#22FF55" stop-opacity="0.30"/>
       <stop offset="100%" stop-color="#22FF55" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowR" cx="88%" cy="35%" r="38%">
-      <stop offset="0%" stop-color="#16A34A" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#16A34A" stop-opacity="0"/>
+    <radialGradient id="arcGlow" cx="90%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="greenText" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#86EFAC"/>
-      <stop offset="50%" stop-color="#22FF55"/>
-      <stop offset="100%" stop-color="#10B981"/>
+    <linearGradient id="mixGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22FF55"/>
+      <stop offset="48%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FACC15"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22FF55" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <!-- Base Frame -->
-  <rect width="920" height="265" rx="18" fill="url(#bg)"/>
-  <rect width="920" height="265" rx="18" fill="url(#grid)"/>
-  <rect width="920" height="265" rx="18" fill="url(#glowL)"/>
-  <rect width="920" height="265" rx="18" fill="url(#glowR)"/>
-  <rect x="1.5" y="1.5" width="917" height="262" rx="17" fill="none" stroke="#22FF55" stroke-opacity="0.38" stroke-width="1.5"/>
+  <rect width="920" height="278" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="278" rx="18" fill="url(#grid)"/>
+  <rect width="920" height="278" rx="18" fill="url(#omniGlow)"/>
+  <rect width="920" height="278" rx="18" fill="url(#arcGlow)"/>
+  <rect x="1.5" y="1.5" width="917" height="275" rx="17" fill="none" stroke="url(#mixGrad)" stroke-opacity="0.58" stroke-width="1.6"/>
 
-  <!-- Futuristic Skyline Silhouette -->
-  <path d="M0 265 L0 232 L26 232 L26 216 L54 216 L54 236 L82 236 L82 198 L108 198 L108 232 L144 232 L144 212 L176 212 L176 240 L212 240 L212 222 L248 222 L248 246 L672 246 L672 222 L708 222 L708 240 L744 240 L744 210 L776 210 L776 232 L812 232 L812 196 L838 196 L838 234 L868 234 L868 214 L896 214 L896 236 L920 236 L920 265 Z" fill="#030805" opacity="0.88"/>
+  <!-- Energy Bridge Line -->
+  <path d="M134 102 L200 102" stroke="#22FF55" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M720 102 L786 102" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 4"/>
 
-  <!-- Glowing Omnitrix Dial (Left) -->
-  <g transform="translate(86, 98)">
-    <circle r="44" fill="#041008" stroke="#22FF55" stroke-width="2.5" stroke-opacity="0.7"/>
-    <circle r="35" fill="none" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.8"/>
-    <circle r="29" fill="#0B2212" stroke="#22FF55" stroke-width="2"/>
-    <polygon points="-16,-20 16,-20 5,0 16,20 -16,20 -5,0" fill="#22FF55" opacity="0.92"/>
-    <polygon points="-29,-16 -6,0 -29,16" fill="#050C07"/>
-    <polygon points="29,-16 6,0 29,16" fill="#050C07"/>
+  <!-- Skyline Silhouette -->
+  <path d="M0 278 L0 242 L34 242 L34 224 L66 224 L66 244 L96 244 L96 206 L124 206 L124 240 L166 240 L166 220 L204 220 L204 250 L716 250 L716 220 L754 220 L754 240 L796 240 L796 204 L824 204 L824 242 L858 242 L858 222 L890 222 L890 244 L920 244 L920 278 Z" fill="#030507" opacity="0.88"/>
+
+  <!-- Left: Ben 10 Omnitrix Dial -->
+  <g transform="translate(86, 102)">
+    <circle r="46" fill="#041008" stroke="#22FF55" stroke-width="2.5" stroke-opacity="0.8"/>
+    <circle r="37" fill="none" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <circle r="30" fill="#0A2112" stroke="#22FF55" stroke-width="2"/>
+    <polygon points="-17,-21 17,-21 5,0 17,21 -17,21 -5,0" fill="#22FF55"/>
+    <polygon points="-30,-17 -6,0 -30,17" fill="#050C07"/>
+    <polygon points="30,-17 6,0 30,17" fill="#050C07"/>
   </g>
 
-  <!-- Glowing Omnitrix Core (Right) -->
-  <g transform="translate(834, 98)">
-    <circle r="44" fill="#041008" stroke="#22FF55" stroke-width="2.5" stroke-opacity="0.7"/>
-    <circle r="35" fill="none" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.8"/>
-    <circle r="29" fill="#0B2212" stroke="#22FF55" stroke-width="2"/>
-    <polygon points="-16,-20 16,-20 5,0 16,20 -16,20 -5,0" fill="#22FF55" opacity="0.92"/>
-    <polygon points="-29,-16 -6,0 -29,16" fill="#050C07"/>
-    <polygon points="29,-16 6,0 29,16" fill="#050C07"/>
+  <!-- Right: Avengers Arc Reactor / Vibranium Hex Shield -->
+  <g transform="translate(834, 102)">
+    <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="#07121A" stroke="#EF4444" stroke-width="2.4" stroke-opacity="0.85"/>
+    <circle r="34" fill="#081C2B" stroke="#38BDF8" stroke-width="2.2" stroke-dasharray="9 5"/>
+    <circle r="22" fill="#0B2940" stroke="#FACC15" stroke-width="2.4"/>
+    <polygon points="0,-14 12,9 -12,9" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.5"/>
   </g>
 
-  <!-- Corner Brackets -->
-  <path d="M18 32 L18 18 L32 18" fill="none" stroke="#22FF55" stroke-width="2" opacity="0.75"/>
-  <path d="M902 32 L902 18 L888 18" fill="none" stroke="#22FF55" stroke-width="2" opacity="0.75"/>
-  <path d="M18 233 L18 247 L32 247" fill="none" stroke="#22FF55" stroke-width="2" opacity="0.75"/>
-  <path d="M902 233 L902 247 L888 247" fill="none" stroke="#22FF55" stroke-width="2" opacity="0.75"/>
+  <!-- Corner Brackets (Green left, Gold right) -->
+  <path d="M18 32 L18 18 L32 18" fill="none" stroke="#22FF55" stroke-width="2.2"/>
+  <path d="M902 32 L902 18 L888 18" fill="none" stroke="#FACC15" stroke-width="2.2"/>
+  <path d="M18 246 L18 260 L32 260" fill="none" stroke="#22FF55" stroke-width="2.2"/>
+  <path d="M902 246 L902 260 L888 260" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
 
   <!-- Eyebrow -->
-  <text x="460" y="54" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.4">&gt; omnitrix_init();  // it's coding time</text>
+  <text x="460" y="52" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">&gt; omnitrix_x_avengers.init();  // assemble &amp; ship</text>
 
-  <!-- Main Name -->
-  <rect x="206" y="74" width="4" height="38" rx="2" fill="#22FF55"/>
-  <text x="466" y="106" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="800" letter-spacing="2">MUSHFIQ <tspan fill="url(#greenText)">TAOWHID</tspan></text>
+  <!-- Main Title -->
+  <text x="460" y="108" text-anchor="middle" fill="url(#mixGrad)" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="40" font-weight="900" letter-spacing="2.4">MUSHFIQ TAOWHID</text>
 
   <!-- Subtitle -->
-  <text x="460" y="134" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">FULL-STACK DEVELOPER &amp; FINTECH BUILDER • BANGLADESH</text>
+  <text x="460" y="136" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="600" letter-spacing="1.8">WEB &amp; SOFTWARE DEVELOPER • FOUNDER • DHAKA, BANGLADESH</text>
 
-  <!-- Feature Pills Row -->
-  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
-    <rect x="190" y="156" width="132" height="28" rx="8" fill="#0B1F13" stroke="#22FF55" stroke-opacity="0.45"/>
-    <text x="256" y="174" fill="#DCFCE7">Payment Gateways</text>
+  <!-- Crossover Pills Row -->
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="172" y="160" width="136" height="28" rx="8" fill="#0B1F13" stroke="#22FF55" stroke-opacity="0.6"/>
+    <text x="240" y="178" fill="#DCFCE7">DurontoPayBD</text>
 
-    <rect x="332" y="156" width="118" height="28" rx="8" fill="#0B1F13" stroke="#22FF55" stroke-opacity="0.45"/>
-    <text x="391" y="174" fill="#DCFCE7">3D Motion UI</text>
+    <rect x="318" y="160" width="124" height="28" rx="8" fill="#170E29" stroke="#8B5CF6" stroke-opacity="0.7"/>
+    <text x="380" y="178" fill="#EDE9FE">OrderChokh</text>
 
-    <rect x="460" y="156" width="144" height="28" rx="8" fill="#0B1F13" stroke="#22FF55" stroke-opacity="0.45"/>
-    <text x="532" y="174" fill="#DCFCE7">PHP / WooCommerce</text>
+    <rect x="452" y="160" width="128" height="28" rx="8" fill="#071929" stroke="#38BDF8" stroke-opacity="0.7"/>
+    <text x="516" y="178" fill="#E0F2FE">DurontoHost</text>
 
-    <rect x="614" y="156" width="116" height="28" rx="8" fill="#0B1F13" stroke="#22FF55" stroke-opacity="0.45"/>
-    <text x="672" y="174" fill="#DCFCE7">TypeScript</text>
+    <rect x="590" y="160" width="158" height="28" rx="8" fill="#1B1205" stroke="#FACC15" stroke-opacity="0.7"/>
+    <text x="669" y="178" fill="#FEF08A">GrowCart • TopUp</text>
   </g>
 
-  <!-- Language Chips Row -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" text-anchor="middle">
-    <rect x="260" y="198" width="62" height="24" rx="6" fill="#07130C" stroke="#16A34A" stroke-opacity="0.7"/>
-    <text x="291" y="214" fill="#86EFAC">PHP</text>
-
-    <rect x="332" y="198" width="96" height="24" rx="6" fill="#07130C" stroke="#16A34A" stroke-opacity="0.7"/>
-    <text x="380" y="214" fill="#86EFAC">TypeScript</text>
-
-    <rect x="438" y="198" width="88" height="24" rx="6" fill="#07130C" stroke="#16A34A" stroke-opacity="0.7"/>
-    <text x="482" y="214" fill="#86EFAC">CSS / 3D</text>
-
-    <rect x="536" y="198" width="68" height="24" rx="6" fill="#07130C" stroke="#16A34A" stroke-opacity="0.7"/>
-    <text x="570" y="214" fill="#86EFAC">MySQL</text>
-
-    <rect x="614" y="198" width="66" height="24" rx="6" fill="#07130C" stroke="#16A34A" stroke-opacity="0.7"/>
-    <text x="647" y="214" fill="#86EFAC">Kotlin</text>
-  </g>
+  <!-- Edition Tag -->
+  <text x="460" y="218" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.6">OMNITRIX EDITION × STARK TECH EDITION • HSC @ DMD IDEAL COLLEGE</text>
 </svg>
