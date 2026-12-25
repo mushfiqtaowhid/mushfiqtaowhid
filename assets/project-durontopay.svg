@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 306" width="440" height="306">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#18090B"/><stop offset="100%" stop-color="#050608"/></linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#EF4444"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+  </defs>
+  <rect width="440" height="306" rx="16" fill="url(#cbg)"/>
+  <rect x="1" y="1" width="438" height="304" rx="15" fill="none" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="10" y="10" width="420" height="122" rx="11" fill="#260D11"/>
+  <rect x="20" y="20" width="130" height="20" rx="5" fill="#050709" stroke="#EF4444" stroke-opacity="0.55"/>
+  <text x="85" y="34" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace,monospace" font-size="9.5" font-weight="700">MARK LXXXV / 01</text>
+  <g transform="translate(220,76)"><circle r="32" fill="#090708" stroke="#EF4444" stroke-width="2.5"/><circle r="22" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/><polygon points="0,-13 11,8 -11,8" fill="#FEF08A"/></g>
+  <text x="24" y="160" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="800">DurontoPayBD</text>
+  <text x="24" y="179" fill="#F59E0B" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">PHP 8.2+ • CI4 HMVC • PAYMENT CORE</text>
+  <text x="24" y="202" fill="#CBD5E1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.3">Automated multi-channel MFS, Bank &amp; Bangla QR gateway.</text>
+  <rect x="24" y="220" width="56" height="22" rx="6" fill="#05080A" stroke="#EF4444" stroke-opacity="0.72"/><text x="52.0" y="235" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">PHP</text><rect x="88" y="220" width="56" height="22" rx="6" fill="#05080A" stroke="#EF4444" stroke-opacity="0.72"/><text x="116.0" y="235" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">CI4</text><rect x="152" y="220" width="74" height="22" rx="6" fill="#05080A" stroke="#EF4444" stroke-opacity="0.72"/><text x="189.0" y="235" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace,monospace" font-size="10.2" font-weight="700">FINTECH</text>
+  <rect x="24" y="256" width="154" height="32" rx="9" fill="url(#btn)"/>
+  <text x="101" y="276" text-anchor="middle" fill="#050709" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="900">View project &#8599;</text>
+  <rect x="380" y="256" width="36" height="32" rx="9" fill="#070A0D" stroke="#EF4444" stroke-opacity="0.5"/>
+  <text x="398" y="277" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace,monospace" font-size="14">&#8599;</text>
+</svg>
